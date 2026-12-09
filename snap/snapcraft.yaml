@@ -46,6 +46,7 @@ apps:
       - audio-playback
       - home
       - network
+      - network-status
       - removable-media
       - unity7
 
