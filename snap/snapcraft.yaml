@@ -5,17 +5,23 @@ title: Papr
 icon: snap/gui/papr.png
 summary: A local RSS reader with a desktop app and command-line companion
 description: |
-  Papr is a local-first RSS reader with feeds and folders, full-text
-  articles, tags, highlights, OPML import and export, an audio player,
-  newsletters and FreshRSS sync. Optional AI features use your own provider.
+  Papr is a local-first RSS reader with feeds and folders, full-text articles,
+  tags, highlights, OPML import and export, an audio player, newsletters and
+  FreshRSS sync. Optional AI features use your own provider.
 
-  Open Papr from your application menu or run papr for the desktop.
-  Run papr.cli to read, search, refresh and manage the same local feeds
-  from the command line. Launch the desktop once to create the database.
+  **Getting started**
 
-  This strictly confined snap stores its own data and settings. Configure
-  host agents to call papr.cli manually; automatic agent setup and the
-  application's launch-at-login setting are unavailable.
+  Open Papr from your application menu and add a feed or import an OPML file.
+  After this first launch, you can read and manage the same feeds from a
+  terminal:
+
+     papr.cli feeds
+     papr.cli --help
+
+  **Access**
+
+  Papr can open files in your home directory. To use it from an AI agent, set
+  up the agent to run papr.cli yourself. Launch at login is unavailable.
 license: MIT
 grade: stable
 confinement: strict
